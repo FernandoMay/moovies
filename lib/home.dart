@@ -66,7 +66,7 @@ class Homie extends StatefulWidget {
 class _HomieState extends State<Homie> {
   final PageController _pageController = PageController(viewportFraction: 0.9);
   late Future<List<Moovie>> _moovies;
-  int _currentPageIndex = 0;
+  final int _currentPageIndex = 0;
 
   @override
   void initState() {
@@ -201,7 +201,7 @@ class MovieTile extends StatefulWidget {
 
 class _MovieTileState extends State<MovieTile> {
   late final PageController _pageController;
-  bool _isActive = false;
+  final bool _isActive = false;
 
   @override
   void initState() {

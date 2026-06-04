@@ -5,7 +5,6 @@ import 'dart:convert';
 //
 //     final tmdb = tmdbFromJson(jsonString);
 
-import 'dart:convert';
 
 Tmdb tmdbFromJson(String str) => Tmdb.fromJson(json.decode(str));
 
