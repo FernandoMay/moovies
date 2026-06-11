@@ -1,6 +1,5 @@
 import 'package:firebase_core/firebase_core.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:moovies/constants.dart';
+import 'package:flutter/material.dart';
 import 'package:moovies/firebase_options.dart';
 import 'package:moovies/providers.dart';
 import 'package:moovies/splash.dart';
@@ -21,16 +20,16 @@ Future<void> main() async {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return const CupertinoApp(
+    return MaterialApp(
       title: 'Moovies',
       debugShowCheckedModeBanner: false,
-      theme: CupertinoThemeData(
-        primaryColor: lightColor,
+      theme: ThemeData(
+        useMaterial3: true,
+        colorSchemeSeed: const Color(0xFFE53935),
       ),
-      home: Splash(),
+      home: const Splash(),
     );
   }
 }

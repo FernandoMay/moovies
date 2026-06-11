@@ -149,10 +149,10 @@ class FMoovie {
       };
 }
 
-enum OriginalLanguage { EN, ES }
+enum OriginalLanguage { en, es }
 
 final originalLanguageValues =
-    EnumValues({"en": OriginalLanguage.EN, "es": OriginalLanguage.ES});
+    EnumValues({"en": OriginalLanguage.en, "es": OriginalLanguage.es});
 
 class EnumValues<T> {
   Map<String, T> map;

@@ -9,7 +9,7 @@ class Home extends StatefulWidget {
   const Home({Key? key}) : super(key: key);
 
   @override
-  _HomeState createState() => _HomeState();
+  State<Home> createState() => _HomeState();
 }
 
 class _HomeState extends State<Home> {
@@ -51,7 +51,7 @@ class _HomeState extends State<Home> {
 final favRef =
     FirebaseFirestore.instance.collection('favmoovies').withConverter<FMoovie>(
           fromFirestore: (snapshots, _) => FMoovie.fromJson(snapshots.data()!),
-          toFirestore: (FMoovie, _) => FMoovie.toJson(),
+          toFirestore: (movie, _) => movie.toJson(),
         );
 final userFavRef =
     FirebaseFirestore.instance.collection('favmoovies').doc('userFavs');
@@ -65,14 +65,12 @@ class Homie extends StatefulWidget {
 
 class _HomieState extends State<Homie> {
   final PageController _pageController = PageController(viewportFraction: 0.9);
-  late Future<List<Moovie>> _moovies;
   final int _currentPageIndex = 0;
 
   @override
   void initState() {
     final moovies = Provider.of<MoovieProvider>(context, listen: false);
     moovies.fetchData();
-    _moovies = Moovies.getPopularMovies();
     super.initState();
   }
 
@@ -196,7 +194,7 @@ class MovieTile extends StatefulWidget {
   const MovieTile({Key? key, required this.movie}) : super(key: key);
 
   @override
-  _MovieTileState createState() => _MovieTileState();
+  State<MovieTile> createState() => _MovieTileState();
 }
 
 class _MovieTileState extends State<MovieTile> {
@@ -247,7 +245,7 @@ class _MovieTileState extends State<MovieTile> {
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
                     colors: [
-                      bgColor.withOpacity(0.0),
+                      bgColor.withValues(alpha: 0.0),
                       bgColor,
                     ]),
               ),
