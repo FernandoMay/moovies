@@ -1,28 +1,16 @@
-# Moovies 🎬
+# moovies
 
-**Moovies** is a movie discovery app that lets users browse popular films, build a watchlist, and save favorites — all backed by Firebase.
+A new Flutter project.
 
-Built with **Flutter** using **Material 3** design and a bold red identity (`#E53935`).
+## Getting Started
 
-## Stack
+This project is a starting point for a Flutter application.
 
-- **Flutter** — Cross-platform mobile framework (Material 3)
-- **Firebase** — Authentication, Firestore (real-time favorites)
-- **Provider** — State management
-- **HTTP** — TMDB REST API integration
+A few resources to get you started if this is your first Flutter project:
 
-## Quick Start
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-```bash
-flutter pub get
-flutter run
-```
-
-Requires Firebase configuration and a TMDB API key (set in `lib/models.dart`).
-
-## CI/CD
-
-This project uses GitHub Actions for continuous integration. Every push or pull request to `main` runs:
-
-- `flutter analyze` — static analysis (zero warnings)
-- `flutter test` — unit tests (model serialization roundtrips)
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
